@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Login - Gugus Penjamin Mutu</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body style="padding-top:70px;">
+<nav class="navbar navbar-expand-lg navbar-light fixed-top shadow-sm bg-white">
+  <div class="container">
+    <a class="navbar-brand d-flex align-items-center" href="index.html">
+      <img src="assets/images.png" alt="Logo" style="height:36px;margin-right:10px;">
+      <span>Fakultas Teknik UMSurabaya</span>
+    </a>
+  </div>
+</nav>
+
+<main class="container py-5">
+  <div class="row justify-content-center">
+    <div class="col-md-6">
+      <div class="card p-4">
+        <h4 class="mb-3 text-center">Masuk ke Sistem</h4>
+
+        <form id="loginForm">
+          <div class="mb-2">
+            <label class="form-label">Username</label>
+            <input class="form-control" id="loginUsername" required>
+          </div>
+          <div class="mb-2">
+            <label class="form-label">Password</label>
+            <input type="password" class="form-control" id="loginPassword" required>
+          </div>
+          <div class="d-flex justify-content-between align-items-center mb-3">
+            <a href="#" id="showRegister">Belum punya akun? Daftar</a>
+            <button class="btn btn-primary" type="submit">Masuk</button>
+          </div>
+        </form>
+
+        <form id="registerForm" class="hidden">
+          <h5 class="mb-3 text-center">Daftar Akun Baru</h5>
+          <div class="mb-2">
+            <label class="form-label">Username</label>
+            <input class="form-control" id="regUsername" required>
+          </div>
+          <div class="mb-2">
+            <label class="form-label">Password</label>
+            <input type="password" class="form-control" id="regPassword" required>
+          </div>
+          <div class="mb-2">
+            <label class="form-label">Role</label>
+            <select id="regRole" class="form-select" required>
+              <option value="">-- Pilih Role --</option>
+              <option>Admin</option>
+              <option>UPM</option>
+              <option>Kaprodi</option>
+              <option>GPM</option>
+            </select>
+          </div>
+          <div class="mb-3 hidden" id="prodiWrapper">
+            <label class="form-label">Pilih Prodi</label>
+            <select id="regProdi" class="form-select">
+              <option value="">-- Pilih Prodi --</option>
+              <option>Informatika</option>
+              <option>Teknik Mesin</option>
+              <option>Teknik Elektro</option>
+              <option>Teknik Sipil</option>
+              <option>Teknik Perkapalan</option>
+              <option>Arsitektur</option>
+              <option>Teknik Industri</option>
+            </select>
+          </div>
+          <div class="d-flex justify-content-between align-items-center">
+            <a href="#" id="showLogin">Sudah punya akun? Masuk</a>
+            <button class="btn btn-primary" id="btnRegister" type="submit" disabled>Daftar Akun</button>
+          </div>
+        </form>
+
+      </div>
+    </div>
+  </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/script.js"></script>
+<script>
+// small init for login page to reuse script.js logic in multi-page flow
+document.addEventListener('DOMContentLoaded', ()=>{
+  if(typeof initAuthPage === 'function') initAuthPage();
+});
+</script>
+</body>
+</html>

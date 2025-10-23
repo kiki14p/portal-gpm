@@ -1,0 +1,131 @@
+:root {
+  --primary: #004080;
+  --bg: #f8fafc;
+  --card-radius: 12px;
+}
+body {
+  font-family: "Segoe UI", Roboto, "Open Sans", sans-serif;
+  background: var(--bg);
+  color: #222;
+  margin: 0;
+}
+.navbar-brand span{ font-weight:700; color:var(--primary); }
+.hero { background:linear-gradient(90deg, rgba(0,64,128,0.03), rgba(255,255,255,0)); }
+.section-full { padding:60px 0; }
+.text-primary { color:var(--primary) !important; }
+.card { border-radius:12px; }
+.hidden { display:none !important; }
+.prodi-grid { display:grid; gap:24px; grid-template-columns:repeat(auto-fill,minmax(240px,1fr)); }
+.prodi-card { background:#fff; padding:28px; border-radius:12px; box-shadow:0 6px 18px rgba(0,0,0,0.06); text-align:center; }
+.footer-small { font-size:12px; color:#6b7280; }
+.badge-status { font-size:12px; padding:6px 8px; border-radius:8px; }
+
+:root {
+  --primary: #004080;
+  --bg: #f8fafc;
+  --card-radius: 12px;
+}
+
+/* ======== Dasar Halaman ======== */
+body {
+  font-family: "Segoe UI", Roboto, "Open Sans", sans-serif;
+  background: var(--bg);
+  color: #222;
+  margin: 0;
+  scroll-behavior: smooth; /* supaya scroll antar menu halus */
+}
+
+/* ======== Navbar ======== */
+.navbar {
+  background-color: #fff;
+  transition: 0.3s;
+}
+.navbar-brand span {
+  font-weight: 700;
+  color: var(--primary);
+}
+.nav-link {
+  color: #333;
+  font-weight: 500;
+}
+.nav-link:hover {
+  color: var(--primary);
+}
+.btn-primary {
+  background-color: var(--primary);
+  border: none;
+}
+.btn-primary:hover {
+  background-color: #003366;
+}
+
+/* ======== Section Full Layar ======== */
+.section-full {
+  min-height: 100vh;              /* isi penuh satu layar */
+  padding: 100px 0;               /* jarak agar konten tak ketutup navbar */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ======== Hero / Home ======== */
+.hero {
+  background: linear-gradient(135deg, var(--primary), #0066cc);
+  color: #fff;
+  text-align: center;
+}
+.hero h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+.hero p {
+  font-size: 1.1rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* ======== About Me ======== */
+#about {
+  background: #fff;
+  color: #333;
+  text-align: center;
+}
+#about img {
+  border-radius: 50%;
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
+#about h2 {
+  color: var(--primary);
+  font-weight: 600;
+}
+
+/* ======== Dokumen ======== */
+#documents {
+  background: #f0f3f7;
+}
+#documents h2 {
+  color: var(--primary);
+  font-weight: 700;
+}
+.card {
+  border-radius: var(--card-radius);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.2s;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* ======== Footer ======== */
+footer {
+  background: #fff;
+  padding: 20px 0;
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+  border-top: 1px solid #e0e0e0;
+}
